@@ -1,0 +1,186 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.pricing-container {
+    text-align: center;
+    max-width: 900px;
+    width: 100%;
+}
+
+h1 { color: #1e293b; margin-bottom: 10px; }
+p { color: #64748b; margin-bottom: 30px; }
+
+/* Toggle Checkbox Styles */
+.toggle-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+    font-weight: bold;
+    color: #334155;
+}
+
+.discount {
+    color: #10b981;
+    font-size: 0.85rem;
+    background: #d1fae5;
+    padding: 2px 8px;
+    border-radius: 12px;
+}
+
+.toggle-checkbox {
+    display: none; /* Hide real checkbox */
+}
+
+.toggle-label {
+    width: 60px;
+    height: 30px;
+    background: #cbd5e1;
+    border-radius: 30px;
+    position: relative;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.toggle-label::after {
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 24px;
+    height: 24px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.3s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Checkbox checked state logic */
+.toggle-checkbox:checked + .toggle-label {
+    background: #3b82f6;
+}
+
+.toggle-checkbox:checked + .toggle-label::after {
+    transform: translateX(30px);
+}
+
+/* Pricing Cards Layout */
+.cards-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    width: 300px;
+    position: relative;
+    border: 1px solid #e2e8f0;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card.popular {
+    border: 2px solid #3b82f6;
+    transform: scale(1.05);
+}
+
+.card.popular:hover {
+    transform: scale(1.05) translateY(-5px);
+}
+
+.badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #3b82f6;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+h3 { color: #0f172a; margin-top: 0; }
+
+.price {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #0f172a;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+}
+
+.currency { font-size: 1.5rem; position: relative; top: -15px; }
+.period { font-size: 1rem; color: #64748b; font-weight: normal; }
+
+/* The magic: Hiding and showing prices based on checkbox */
+body:has(#pricing-toggle:checked) .amount.monthly { display: none; }
+body:has(#pricing-toggle:checked) .amount.yearly { display: inline; }
+
+/* Default state */
+.amount.yearly { display: none; }
+.amount.monthly { display: inline; }
+
+.features {
+    list-style: none;
+    padding: 0;
+    margin: 30px 0;
+    text-align: left;
+}
+
+.features li {
+    padding: 10px 0;
+    border-bottom: 1px solid #f1f5f9;
+    color: #475569;
+}
+
+.features li::before {
+    content: '✓';
+    color: #10b981;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.plan-btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #3b82f6;
+    background: transparent;
+    color: #3b82f6;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.plan-btn:hover {
+    background: #eff6ff;
+}
+
+.btn-active {
+    background: #3b82f6;
+    color: white;
+}
+
+.btn-active:hover {
+    background: #2563eb;
+}

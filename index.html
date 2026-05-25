@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="pricing-container">
+        <header>
+            <h1>Simple, Transparent Pricing</h1>
+            <p>No hidden fees. Cancel anytime.</p>
+            
+            <!-- Checkbox Hack for Toggle -->
+            <div class="toggle-container">
+                <span>Monthly</span>
+                <input type="checkbox" id="pricing-toggle" class="toggle-checkbox">
+                <label for="pricing-toggle" class="toggle-label"></label>
+                <span>Yearly <span class="discount">(Save 20%)</span></span>
+            </div>
+        </header>
+
+        <div class="cards-wrapper">
+            <!-- Basic Card -->
+            <div class="card">
+                <h3>Basic</h3>
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount monthly">19</span>
+                    <span class="amount yearly">15</span>
+                    <span class="period">/mo</span>
+                </div>
+                <ul class="features">
+                    <li>1 User Account</li>
+                    <li>10GB Storage</li>
+                    <li>Basic Support</li>
+                </ul>
+                <button class="plan-btn">Choose Basic</button>
+            </div>
+
+            <!-- Pro Card -->
+            <div class="card popular">
+                <div class="badge">Most Popular</div>
+                <h3>Professional</h3>
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount monthly">49</span>
+                    <span class="amount yearly">39</span>
+                    <span class="period">/mo</span>
+                </div>
+                <ul class="features">
+                    <li>5 User Accounts</li>
+                    <li>50GB Storage</li>
+                    <li>Priority Support</li>
+                    <li>Advanced Analytics</li>
+                </ul>
+                <button class="plan-btn btn-active">Choose Pro</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
